@@ -13,3 +13,9 @@
 # limitations under the License.
 #
 
+PRODUCT_PACKAGE_OVERLAYS += \
+	vendor/fairphone/fp2-sibon/overlay
+
+DEVICE_PACKAGE_OVERLAYS += \
+	vendor/fairphone/fp2-sibon/overlay
+
