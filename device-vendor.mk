@@ -19,3 +19,5 @@ PRODUCT_PACKAGE_OVERLAYS += \
 DEVICE_PACKAGE_OVERLAYS += \
 	vendor/fairphone/fp2-sibon/overlay
 
+PRODUCT_PACKAGES := \
+	FirefoxKlar
