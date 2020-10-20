@@ -18,4 +18,5 @@ DEVICE_PACKAGE_OVERLAYS += \
 
 # F-Droid packages
 PRODUCT_PACKAGES += \
+	F-Droid \
 	F-DroidPrivilegedExtension
