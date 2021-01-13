@@ -1,4 +1,4 @@
-# Copyright 2018-2020 Fairphone B.V.
+# Copyright 2018-2021 Fairphone B.V.
 #
 # Licensed under the Apache License, Version 2.0 (the "License");
 # you may not use this file except in compliance with the License.
@@ -15,6 +15,10 @@
 
 DEVICE_PACKAGE_OVERLAYS += \
 	vendor/fairphone/fp2-sibon/overlay
+
+# AOSP packages
+PRODUCT_PACKAGES += \
+	messaging
 
 # F-Droid packages
 PRODUCT_PACKAGES += \
