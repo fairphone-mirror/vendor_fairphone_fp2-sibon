@@ -20,6 +20,10 @@ DEVICE_PACKAGE_OVERLAYS += \
 PRODUCT_PACKAGES += \
 	messaging
 
+# UnifiedNLP
+PRODUCT_PACKAGES += \
+	UnifiedNlp
+
 # F-Droid packages
 PRODUCT_PACKAGES += \
 	F-Droid \
