@@ -24,6 +24,10 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
 	UnifiedNlp
 
+# SetupWizard
+PRODUCT_PACKAGES += \
+	FairphoneSetupWizard
+
 # F-Droid packages
 PRODUCT_PACKAGES += \
 	F-Droid \
