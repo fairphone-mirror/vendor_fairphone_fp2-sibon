@@ -17,7 +17,9 @@
 
 <resources>
     <string-array name="wallpapers" translatable="false">
+        <item>a10_blue</item>
         <item>a7_blue</item>
+        <item>a7_bw</item>
         <item>a7_orange</item>
         <item>a</item>
         <item>b</item>
